@@ -2,6 +2,10 @@
 
 AWS Certified AI Practitioner (AIF-C01) の合格体験記です。得点は 935 点でした。
 
+:::note info
+本記事は[AWS 認定プログラムアグリーメント](https://aws.amazon.com/jp/certification/certification-agreement/?nc1=h_ls)に則り、試験で出題された内容に触れることはありません。
+:::
+
 ## 所持資格と実務経験
 
 メガクラウドそれぞれのアソシエイト資格ないしプロフェッショナル資格を所持しています：
@@ -37,7 +41,7 @@ Gemini 先生の講義である程度の知識は身に付けられましたが�
 
 ## 模擬試験
 
-試験には採点対象外の設問が 10 問含まれていることを踏まえ、模擬試験では 8 割以上取れるまで勉強を続けましたが、結果から見るとオーバーコミットでした。[^3]
+試験には採点対象外の設問が 15 問含まれていることを踏まえ、模擬試験では 8 割以上取れるまで勉強を続けましたが、結果から見るとオーバーコミットでした。[^3]
 
 [^3]: SAP-C02 のときも同じことを書いているので、筆者の性格であると考えられます。
 
@@ -57,12 +61,12 @@ SAP-C02 の時と異なり、日本語の問題集が充実していたため助
   * どの資格に取り組む時もそうですが、最初は難しく感じた問題集に帰ってきた時にサクサク回答できると、成長を実感しますよね。
 * [AWS認定AI プラクティショナー (AIF-C01) 演習テスト（詳説付き） | Udemy](https://www.udemy.com/course/aws-ai-practitioner-aif-c01/)（￥2,600）
   * 65 問 * 4
-* [AIF-C01 / AWS Certified AI Practitioner 対策テスト4回＋補足問題 | Udemy](https://www.udemy.com/course/aws-certified-ai-practitioner-certification-55-4)（￥2,600）
+* [AIF-C01 / AWS Certified AI Practitioner 対策テスト4回＋補足問題 | Udemy](https://www.udemy.com/course/aws-certified-ai-practitioner-certification-55-4)（￥3,000）
   * 65 問 * 4 + 40 問 + 39 問
 * [演習テスト:AWS認定AIプラクティショナー (AIF-C01) | Udemy](https://www.udemy.com/course/practice-exams-aws-certified-ai-practitioner-jp/)（￥4,200）
   * 65 問 * 4
   * おなじみ Stephane Maarek 氏 による [[Practice Exams] AWS Certified AI Practitioner - AIF-C01](https://www.udemy.com/course/practice-exams-aws-certified-ai-practitioner/) の日本語版です。
-  * 翻訳によるタイムラグのためかは不明ですが、やや情報が古い点も見受けられました。
+  * 一部、やや情報が古い点も見受けられました。
 
 いずれの問題集にも共通する「おすすめしたい理由」として、やはり**人間が商品として提供している教材である**、という点が挙げられます。前述したように、Gemini の「ガイド付き学習」や、他社サービスの類似機能を利用すれば問題集のようなものを生成してくれます。しかし、そこに「商品として教材を提供している」ことに対する人的な責任感はありません。普段のライトな調べもの等であれば生成 AI サービスのハルシネーション混じりな回答で事足りても、こと合否に関わる勉強となると、やはり人間の手によるものの方が安心できるのではないでしょうか。
 
